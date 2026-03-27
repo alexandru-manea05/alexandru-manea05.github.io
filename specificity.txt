@@ -1,0 +1,7 @@
+Sytle "p" will affect all paragraphs (<p>).
+
+Style ".info" will affect all elements with the class "info".
+
+Style "#warning" will affect all elements with the id "warning".
+
+Style "#warning.info" will only affect elements with the id "warning" AND class "info". This is due to the browser priorizing complex elements with their complex style counterparts before taking the more broad ones into account. The 'font-family' will be taken from the "#warning" style, since "#warning.info" dosen't contain one.

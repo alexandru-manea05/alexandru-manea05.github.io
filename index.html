@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+
+        <title>Course homepage</title>
+        <link rel="stylesheet" href="index-styles.css">
+    </head>
+
+    <body>
+        <div class="header">
+            <h1>Welcome to my page!</h1>
+
+            <nav aria-label="Main navigation">
+                <a href="#main-content">Skip to the details.</a>
+                <a href="contact.html">Contact me!</a>
+                <a href="feedback.html">Send me feedback!</a>
+                <a href="card.html">My business card.</a>
+            </nav>
+        </div>
+
+        <main id="main-content">
+            <section>
+                <h2>About me</h2>
+                <p>My name is Manea Alexandru.</p>
+                <p>I'm studying Computer Science at the West University of Timisoara, Year 1.</p>
+                <p>My goal for the Web Design course is to learn the basics of how to create decent webpages.</p>
+            </section>
+
+            <section>
+                <h2>Photo</h2>
+                <img src="images/uvt.png" alt="An image of the West University of Timisoara's Logo.">
+            </section>
+
+            <section>
+                <table border="1">
+                    <caption><h2>Personal Skills</h2></caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Skill</th>
+                            <th scope="col">Current Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Web Design (HTML/CSS/JS)</td>
+                            <td>Beginner</td>
+                        </tr>
+                        <tr>
+                            <td>Programming (C++, Python, C)</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr>
+                            <td>Game Design</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr>
+                            <td>Networking</td>
+                            <td>Intermediate</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Total Skills: 4</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <table border="1">
+                    <caption><h2>Current Projects</h2></caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Project Name</th>
+                            <th scope="col">Technologies</th>
+                            <th scope="col">Difficulty</th>
+                            <th scope="col">Link</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr scope="row">
+                            <td>Web Design Course @ UVT</td>
+                            <td>
+                                <ul>
+                                    <li>HTML5</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <select>
+                                    <option value="Low">Low</option>
+                                    <option value="Medium">Medium</option>
+                                    <option value="Hard">Hard</option>
+                                </select>
+                            </td>
+                            <td><a href="https://stefaniga.github.io/ewd-uvt-2026/">Link to the Project</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <em>@ Manea Alexandru, Year 1 student at UVT - 2026</em>
+        </footer>
+    </body>
+</html>

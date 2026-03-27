@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Give us Feedback!</title>
+        <link rel="stylesheet" href="feedback-styles.css">
+    </head>
+
+    <body>
+        <div class="header">
+            <h2>Navigation Bar</h2>
+
+            <nav id="nav-bar" aria-label="Main navigation">
+                <a href="#main-content">Skip to main content</a>
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+
+        <h1 id="header-text">Give us some feedback!</h1>
+
+        <main id="main-content">
+            <form action="#" method="post" id="feedback-form">
+                <fieldset>
+                    <legend>Feedback Form</legend>
+
+                    <label for="name">Your Name</label>
+                    <input id="name" type="text" required>
+
+                    <label for="email">E-mail</label>
+                    <input id="email" type="text" required>
+
+                    <label for="feedback-field">What would you like to tell us?</label>
+                    <textarea id="feedback-field" type="text" required></textarea>
+
+                    <button id="submit-button" type="submit">Submit</button>
+                </fieldset>
+            </form>
+        </main>
+
+        <table border="1">
+            <tr>
+                <th colspan="5">Feedback Messages</th>
+            </tr>
+            <tr scope="row">
+                <th scope="col">ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">Email</th>
+                <th scope="col">Message</th>
+                <th scope="col">Date</th>
+                <th scope="col">Priority</th>
+            </tr>
+            <tr scope="row">
+                <td>1.</td>
+                <td>Alice</td>
+                <td><a href="mailto:alice@gmail.com">alice@gmail.com</href></td>
+                <td>Hey! Just finished Lab 1!</td>
+                <td>01.01.2026</td>
+                <td><input type="checkbox" value="true"></td>
+            </tr>
+            <tr scope="row">
+                <td>2.</td>
+                <td rowspan="3">Bob</td>
+                <td rowspan="3"><a href="mailto:bob@e-uvt.ro">bob@e-uvt.ro</href></td>
+                <td>Hey, how's it going?</td>
+                <td>09.02.2026</td>
+                <td><input type="checkbox" value="true"></td>
+            </tr>
+            <tr scope="row">
+                <td>3.</td>
+                <td>Do you know the deadline for Lab 3?</tc>
+                <td>09.02.2026</td>
+                <td><input type="checkbox" value="true"></td>
+            </tr>
+            <tr scope="row">
+                <td>4.</td>
+                <td>Can someone share the example solution for Lab 2?</td>
+                <td>21.02.2026</td>
+                <td><input type="checkbox" value="true"></td>
+            </tr>
+        </table>
+    </body>
+</html>

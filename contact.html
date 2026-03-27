@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Contact us!</title>
+        <link rel="stylesheet" href="contact-styles.css">
+    </head>
+
+    <body>
+        <div class="header">
+            <h2>Navigation Bar</h2>
+
+            <nav id="nav-bar" aria-label="Main navigation">
+                <a href="#main-content" class="skip-link">Skip to main content</a>
+                <a href="index.html">Home</a>
+                <a href="feedback.html">Feedback</a>
+            </nav>
+        </div>
+
+        <h1 id="header-text">Contact Us!</h1>
+
+        <main id="main-content">
+            <form action="#" method="post" id="contact-form">
+                <fieldset>
+                    <legend>Contact Form</legend>
+
+                    <label for="name">Your Name</label>
+                    <input id="name" type="text" required>
+
+                    <label for="email">E-mail</label>
+                    <input id="email" type="text" name="email" required>
+
+                    <label for="phone">Phone Number</label>
+
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]\s\-+" title="Digits, spaces, hyphens, or plus only">
+
+                    <button id="submit-button" type="submit">Submit</button>
+                </fieldset>
+            </form>
+        </main>
+    </body>
+</html>

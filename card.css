@@ -1,0 +1,32 @@
+.card {
+    display: grid;
+    grid-template-columns: auto auto ;
+    grid-template-rows: auto;
+    width: 500px;
+    height: 300px;
+    padding: 32px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: center;
+}
+
+.card div {
+    align-self: center;
+    padding: 10px;
+    text-align: center;
+}
+
+.links {
+    justify-self: center;
+    display: flex;
+}
+
+a {
+    border-radius: 20px;
+    border: 1px solid black;
+    margin: 10px;
+    padding: 20px;
+    font-display: none;
+}
