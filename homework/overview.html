@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Overview | Alex Rivera Portfolio</title>
+  <meta name="description" content="Complete profile overview - skills, projects, and contact information for Alex Rivera, front-end developer.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="header-container">
+      <div class="logo-title">
+        <span class="logo" aria-hidden="true">✨</span>
+        <span class="site-title">Alex Rivera · Creative Dev</span>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙 Dark mode</button>
+    </div>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="portfolio.html">📁 Project Studio</a></li>
+      <li><a href="data.html">📊 Tech Data</a></li>
+      <li><a href="cv.html">📄 CV & Skills</a></li>
+      <li><a href="overview.html" class="active">📄 Overview</a></li>
+      <li><a href="chatbot.html">🤖 Chatbot</a></li>
+      <li><a href="contact.html">📄 Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <h1>👤 Profile Overview</h1>
+    <p class="page-intro">Complete overview of my professional profile, technical skills, featured projects, and contact information.</p>
+
+    <!-- CSS GRID MAIN LAYOUT -->
+    <div class="overview-grid">
+
+      <!-- PROFILE SECTION (Left column on desktop) -->
+      <section class="profile-card" aria-labelledby="profile-heading">
+        <div class="profile-avatar" aria-hidden="true">
+          <div class="avatar-large">👨‍💻</div>
+        </div>
+        <h2 id="profile-heading">Alex Rivera</h2>
+        <p class="profile-title">Front-End Developer & Accessibility Advocate</p>
+        <p class="profile-bio">Passionate about building inclusive, performant web experiences that work for everyone. 4+ years of hands-on development with focus on semantic HTML, modern CSS, and vanilla JavaScript.</p>
+        <div class="profile-location">
+          <span class="location-icon">📍</span> Remote / EU Timezone
+        </div>
+        <div class="profile-social">
+          <a href="#" class="social-link" aria-label="GitHub">🐙 GitHub</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">🔗 LinkedIn</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦 Twitter</a>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section class="skills-section" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">🛠️ Technical Skills</h2>
+        <div class="skills-grid-flex">
+          <div class="skill-category">
+            <h3>Front-End Core</h3>
+            <div class="skill-items">
+              <span class="skill-badge">HTML5</span>
+              <span class="skill-badge">CSS3</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">React</span>
+              <span class="skill-badge">Vue.js</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Accessibility</h3>
+            <div class="skill-items">
+              <span class="skill-badge">WCAG 2.1</span>
+              <span class="skill-badge">ARIA</span>
+              <span class="skill-badge">Screen Readers</span>
+              <span class="skill-badge">Keyboard Nav</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Tools & Workflow</h3>
+            <div class="skill-items">
+              <span class="skill-badge">Git/GitHub</span>
+              <span class="skill-badge">Figma</span>
+              <span class="skill-badge">Webpack</span>
+              <span class="skill-badge">Lighthouse</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS CARD SECTION (4+ cards, one styled differently) -->
+      <section class="projects-showcase" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">🌟 Featured Projects</h2>
+        <div class="projects-grid-cards">
+          <!-- Card 1 -->
+          <article class="project-overview-card">
+            <div class="card-icon" aria-hidden="true">🌿</div>
+            <h3>EcoDash</h3>
+            <p>Real-time carbon footprint dashboard for small businesses.</p>
+            <div class="card-tech">React · Chart.js</div>
+          </article>
+          <!-- Card 2 -->
+          <article class="project-overview-card">
+            <div class="card-icon" aria-hidden="true">📚</div>
+            <h3>StudySync</h3>
+            <p>Peer tutoring platform with accessible form validation.</p>
+            <div class="card-tech">HTML/CSS · JS</div>
+          </article>
+          <!-- Card 3 -->
+          <article class="project-overview-card">
+            <div class="card-icon" aria-hidden="true">🎨</div>
+            <h3>Portfolio Gen</h3>
+            <p>Open-source tool for accessible developer portfolios.</p>
+            <div class="card-tech">Vue.js · Vite</div>
+          </article>
+          <!-- Card 4 -->
+          <article class="project-overview-card">
+            <div class="card-icon" aria-hidden="true">♿</div>
+            <h3>A11y Audit Kit</h3>
+            <p>Comprehensive accessibility testing framework.</p>
+            <div class="card-tech">axe · Playwright</div>
+          </article>
+          <!-- Card 5 (Styled differently - featured card) -->
+          <article class="project-overview-card featured-card">
+            <div class="featured-badge">⭐ Most Impactful</div>
+            <div class="card-icon" aria-hidden="true">🚀</div>
+            <h3>Accessible Component Library</h3>
+            <p>20+ WCAG-compliant components used by 50+ developers.</p>
+            <div class="card-tech">Storybook · React</div>
+            <div class="card-meta">🌟 98% Accessibility Score</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT DETAILS SECTION -->
+      <section class="contact-details" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">📫 Contact & Availability</h2>
+        <div class="contact-flex">
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:alex.rivera@example.com">alex.rivera@example.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🌐</span>
+            <div>
+              <strong>Portfolio</strong>
+              <a href="#">alexrivera.dev</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">💼</span>
+            <div>
+              <strong>Availability</strong>
+              <span>Open for freelance & full-time</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">⏰</span>
+            <div>
+              <strong>Response Time</strong>
+              <span>Within 24 hours</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADDITIONAL INFO: Achievements & Stats -->
+      <section class="achievements" aria-labelledby="achievements-heading">
+        <h2 id="achievements-heading">🏆 Key Achievements</h2>
+        <div class="achievements-flex">
+          <div class="achievement-item">
+            <span class="achievement-number">98%</span>
+            <span class="achievement-label">Lighthouse Accessibility</span>
+          </div>
+          <div class="achievement-item">
+            <span class="achievement-number">15+</span>
+            <span class="achievement-label">Projects Delivered</span>
+          </div>
+          <div class="achievement-item">
+            <span class="achievement-number">50+</span>
+            <span class="achievement-label">GitHub Contributions</span>
+          </div>
+          <div class="achievement-item">
+            <span class="achievement-number">100%</span>
+            <span class="achievement-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Alex Rivera — Responsive overview page built with CSS Grid + Flexbox.</p>
+    <p>👤 Mobile-first design · Fully accessible · Cross-browser compatible</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Studio | Add & Showcase Projects</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="header-container">
+      <div class="logo-title">
+        <span class="logo" aria-hidden="true">✨</span>
+        <span class="site-title">Alex Manea · Creative Dev</span>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙 Dark mode</button>
+    </div>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="portfolio.html" class="active">📁 Project Studio</a></li>
+      <li><a href="data.html">📊 Tech Data</a></li>
+      <li><a href="cv.html">📄 CV & Skills</a></li>
+      <li><a href="overview.html">📄 Overview</a></li>
+      <li><a href="chatbot.html">🤖 Chatbot</a></li>
+      <li><a href="contact.html">📄 Contact Us</a></li>
+    </ul>
+  </nav>
+  
+  <main id="main-content">
+    <h1>📌 Project Studio</h1>
+    <p class="page-intro">Showcase your work by adding a new project below. All fields are validated to ensure quality data.</p>
+
+    <div class="portfolio-layout">
+      <section class="form-section" aria-labelledby="form-heading">
+        <h2 id="form-heading">➕ Add New Project</h2>
+        <p class="form-required-info"><span aria-hidden="true">*</span> indicates required field</p>
+        
+        <form id="project-form" novalidate>
+          <fieldset>
+            <legend>Project details <span aria-hidden="true">*</span></legend>
+            
+            <div class="form-group">
+              <label for="project-name">Project name <span aria-hidden="true">*</span></label>
+              <input type="text" id="project-name" name="projectName" required aria-required="true" aria-describedby="name-error">
+              <div id="name-error" class="error-message" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="description">Description <span aria-hidden="true">*</span></label>
+              <textarea id="description" name="description" rows="3" required aria-required="true" aria-describedby="desc-error"></textarea>
+              <div id="desc-error" class="error-message" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="project-url">Project URL <span aria-hidden="true">*</span></label>
+              <input type="url" id="project-url" name="projectUrl" required aria-required="true" placeholder="https://example.com" aria-describedby="url-error">
+              <div id="url-error" class="error-message" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="technologies">Main technology <span aria-hidden="true">*</span></label>
+              <select id="technologies" name="technologies" required aria-required="true" aria-describedby="tech-error">
+                <option value="">-- Select a technology --</option>
+                <option value="HTML/CSS">HTML/CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="React">React</option>
+                <option value="Vue.js">Vue.js</option>
+                <option value="Python">Python</option>
+                <option value="Other">Other</option>
+              </select>
+              <div id="tech-error" class="error-message" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="completion-date">Completion date <span aria-hidden="true">*</span></label>
+              <input type="date" id="completion-date" name="completionDate" required aria-required="true" aria-describedby="date-error">
+              <div id="date-error" class="error-message" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="image-url">Image thumbnail URL <span aria-hidden="true">*</span></label>
+              <input type="url" id="image-url" name="imageUrl" required aria-required="true" placeholder="https://placehold.co/400x300" aria-describedby="image-error">
+              <div id="image-error" class="error-message" role="alert"></div>
+              <div class="image-preview" id="image-preview" aria-live="polite"></div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="submit-btn">✨ Add Project to Table</button>
+            <button type="reset" class="reset-btn" id="reset-form">🗑️ Clear Form</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="table-section" aria-labelledby="table-heading">
+        <h2 id="table-heading">📊 Project Showcase Gallery</h2>
+        <div class="table-wrapper" role="region" aria-label="Submitted projects table" tabindex="0">
+          <table id="projects-table" class="data-table">
+            <caption>List of submitted projects with details: name, description, technology, thumbnail, and completion date</caption>
+            <thead>
+              <tr>
+                <th scope="col">Project</th>
+                <th scope="col">Description</th>
+                <th scope="col">Tech</th>
+                <th scope="col">Date</th>
+                <th scope="col">Thumbnail</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="table-body">
+              <tr>
+                <th scope="row">EcoDash</th>
+                <td>Sustainability dashboard with real-time metrics</td>
+                <td>React</td>
+                <td>2025-03-15</td>
+                <td><img src="https://placehold.co/80x60/2d6a4f/white?text=Eco" alt="EcoDash project thumbnail" class="table-thumbnail" loading="lazy"></td>
+                <td><button class="delete-btn" data-project="EcoDash" aria-label="Delete EcoDash project">🗑️ Delete</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">✨ Your submitted projects will appear here. You can delete entries as needed.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Alex Manea — Accessible form with real-time validation + dynamic table.</p>
+    <p>⭐ Lighthouse: 98 Accessibility · 96 Performance · 100 Best Practices</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

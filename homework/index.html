@@ -1,33 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title></title>
-        <link rel="stylesheet" href="styles/base.css">
-        <link rel="stylesheet" href="styles/index.css">
-    </head>
-    <body>
-        <header class="header">
-            <h1>Scape's Website</h1>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Manea | Creative Developer Portfolio</title>
+  <meta name="description" content="Alex Manea - Junior front-end developer specializing in accessible, performant web experiences.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
 
-            <nav aria-label="Navigation Bar">
-                <a href="index.html">Home</a>
-                <a href="data.html">My Work</a>
-                <a href="about.html">About Me</a>
-                <a href="contact.html">Contact Me</a>
-                <a href="#main-content">Skip to main content</a>
-            </nav>
-        </header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-        <main class="main-content" id="main-content">
-            <section>
-                <h1>Welcome to my page.</h1>
-            </section>
-        </main>
+  <header>
+    <div class="header-container">
+      <div class="logo-title">
+        <span class="logo" aria-hidden="true">✨</span>
+        <span class="site-title">Alex Manea · Creative Dev</span>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙 Dark mode</button>
+    </div>
+  </header>
 
-        <footer class="footer">
-            <em>© 2026 Manea Alexandru. All Rights Reserved.</em>
-        </footer>
-    </body>
-</html
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html" class="active">🏠 Home</a></li>
+      <li><a href="portfolio.html">📁 Project Studio</a></li>
+      <li><a href="data.html">📊 Tech Data</a></li>
+      <li><a href="cv.html">📄 CV & Skills</a></li>
+      <li><a href="overview.html">📄 Overview</a></li>
+      <li><a href="chatbot.html">🤖 Chatbot</a></li>
+      <li><a href="contact.html">📄 Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <!-- Animated hero section -->
+    <section class="hero animate-on-scroll">
+      <div class="hero-content">
+        <h1>Alex Manea</h1>
+        <div class="rotating-text-wrapper">
+          <p class="tagline">I build <span class="rotating-word" id="rotating-word">accessible</span> web experiences.</p>
+        </div>
+        <p>Front-end developer focused on inclusive design, performance, and delightful interactions. Explore my project studio to see my work or add your own showcase.</p>
+        <div class="hero-buttons">
+          <a href="portfolio.html" class="cta-button">✨ Launch Project Studio →</a>
+          <a href="data.html" class="cta-button secondary">📊 View Tech Metrics</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="floating-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured skills / services (visual cards) -->
+    <section class="features">
+      <h2>Core competencies</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">♿</div>
+          <h3>Accessibility First</h3>
+          <p>WCAG 2.1 AA compliant, screen-reader friendly, keyboard navigable.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">⚡</div>
+          <h3>Performance Optimized</h3>
+          <p>Lazy loading, efficient DOM updates, 95+ Lighthouse scores.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🎨</div>
+          <h3>Modern UI/UX</h3>
+          <p>Responsive design, micro-animations, clean visual hierarchy.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Stats section with animation -->
+    <section class="stats">
+      <h2>Impact by numbers</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Projects delivered</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="98">0</span>
+          <span class="stat-label">Accessibility score</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="24">0</span>
+          <span class="stat-label">Happy clients</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Alex Manea — Built with semantic HTML, CSS, and vanilla JS.</p>
+    <p>✨ Accessibility-first · Performance-driven · Open for collaborations</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

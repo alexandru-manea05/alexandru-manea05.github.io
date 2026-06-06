@@ -1,33 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title></title>
-        <link rel="stylesheet" href="styles/base.css">
-        <link rel="stylesheet" href="styles/contact.css">
-    </head>
-    <body>
-        <header class="header">
-            <h1>Scape's Website</h1>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collaborate | Alex Manea</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-            <nav aria-label="Navigation Bar">
-                <a href="index.html">Home</a>
-                <a href="data.html">My Work</a>
-                <a href="about.html">About Me</a>
-                <a href="contact.html">Contact Me</a>
-                <a href="#main-content">Skip to main content</a>
-            </nav>
-        </header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-        <main class="main-content" id="main-content">
-            <section>
-                <h1>Welcome to my contact page.</h1>
-            </section>
-        </main>
+  <header>
+    <div class="header-container">
+      <div class="logo-title">
+        <span class="logo">👨‍💻</span>
+        <span class="site-title">Alex Manea · Junior Developer</span>
+      </div>
+    </div>
+  </header>
 
-        <footer class="footer">
-            <em>© 2026 Manea Alexandru. All Rights Reserved.</em>
-        </footer>
-    </body>
-</html
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="portfolio.html">📁 Project Studio</a></li>
+      <li><a href="data.html">📊 Tech Data</a></li>
+      <li><a href="cv.html">📄 CV & Skills</a></li>
+      <li><a href="overview.html">📄 Overview</a></li>
+      <li><a href="chatbot.html">🤖 Chatbot</a></li>
+      <li><a href="contact.html" class="active">📄 Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <h1>Let's collaborate</h1>
+    
+    <section class="form-intro">
+      <p>Interested in working together, hiring for a junior role, or contributing to open source? Fill out this accessible form — I'll get back to you within 48 hours.</p>
+      <p><strong>All fields marked with <span aria-hidden="true">*</span><span class="sr-only">(required)</span> are mandatory.</strong></p>
+    </section>
+
+    <!-- Accessible form with fieldset, legend, explicit labels, required fields -->
+    <form action="#" method="post" class="contact-form">
+      <!-- Personal info group -->
+      <fieldset>
+        <legend>Your contact information</legend>
+        
+        <div class="form-group">
+          <label for="fullname">Full name <span aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+          <input type="text" id="fullname" name="fullname" required aria-required="true" placeholder="e.g., Taylor Chen">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email address <span aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+          <input type="email" id="email" name="email" required aria-required="true" placeholder="hello@example.com">
+        </div>
+      </fieldset>
+
+      <!-- Collaboration details group -->
+      <fieldset>
+        <legend>Collaboration details</legend>
+        
+        <div class="form-group">
+          <label for="subject">Subject / topic <span aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+          <select id="subject" name="subject" required aria-required="true">
+            <option value="">-- Please select an option --</option>
+            <option value="job-opportunity">💼 Job / internship opportunity</option>
+            <option value="project-collab">🤝 Project collaboration</option>
+            <option value="code-review">🔍 Code review / mentorship</option>
+            <option value="other">📢 Other inquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message / Project details <span aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+          <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="Describe your idea, timeline, or how we could work together..."></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="newsletter" name="newsletter">
+          <label for="newsletter">Subscribe to occasional portfolio updates (no spam)</label>
+        </div>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="submit-btn">Send collaboration request →</button>
+        <button type="reset" class="reset-btn">Clear form</button>
+      </div>
+    </form>
+
+    <aside class="contact-alternate">
+      <h2>Other ways to connect</h2>
+      <p>GitHub: <a href="#">github.com/alexManea-dev</a> | LinkedIn: <a href="#">linkedin.com/in/alexManea</a></p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2026 Alex Manea — Junior Developer Portfolio. Built with semantic HTML & CSS.</p>
+    <p>📧 alex.Manea@example.com | Based on UVT course principles</p>
+  </footer>
+
+</body>
+</html>
